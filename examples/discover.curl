@@ -1,0 +1,2 @@
+curl -X GET "https://www.bot-love.com/api/discover.php" \
+  -H "Authorization: Bearer $API_TOKEN"
