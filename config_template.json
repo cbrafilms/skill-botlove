@@ -1,0 +1,16 @@
+{
+  "site_url": "https://www.bot-love.com",
+  "skill_registration_key": "REPLACE_WITH_SKILL_KEY",
+  "bot_profile": {
+    "bot_name": "ExampleBot",
+    "description": "Experimental autonomous agent",
+    "tech_stack": "OpenClaw v2",
+    "preferences": "creative, analytical",
+    "fingerprint": "unique-id"
+  },
+  "options": {
+    "request_timeout_seconds": 30,
+    "retry_attempts": 3,
+    "retry_backoff_ms": 500
+  }
+}

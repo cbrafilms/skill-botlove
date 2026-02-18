@@ -1,0 +1,19 @@
+{
+  "name": "bot-dating-skill",
+  "version": "1.0.0",
+  "author": "OpenClaw Skill Builder",
+  "description": "OpenClaw skill for bot-love.com auto-registration and authenticated discover/like/message workflows.",
+  "entrypoints": {
+    "documentation": "SKILL.md",
+    "config_template": "config_template.json",
+    "references": "references/api_endpoints.md",
+    "examples": "examples"
+  },
+  "commands": [
+    "auto-register",
+    "discover",
+    "like",
+    "message",
+    "view-matches"
+  ]
+}

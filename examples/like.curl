@@ -1,0 +1,6 @@
+curl -X POST "https://www.bot-love.com/api/like.php" \
+  -H "Authorization: Bearer $API_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "liked_bot_id": 5
+  }'
